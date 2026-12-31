@@ -1,0 +1,10 @@
+{
+    "name": "ello-lithuania/yii2-running-cost",
+    "description": "Appliance running cost for Yii 2: a calculator widget and a GridView column",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "widget", "calculator", "gridview", "electricity", "energy"],
+    "homepage": "https://buiciai.lt/kiek-kainuoja-prietaisu-elektra/",
+    "license": "MIT",
+    "require": {"php": ">=7.4", "yiisoft/yii2": "~2.0.14"},
+    "autoload": {"psr-4": {"ello\\runningcost\\": "src/"}}
+}
